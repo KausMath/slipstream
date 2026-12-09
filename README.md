@@ -39,14 +39,16 @@ Day, dusk, night, rain, fog, floodlit night races, and changeable weather where 
 
 ## Controls
 
-| Action  | Keyboard        | Touch   |
-|---------|-----------------|---------|
-| Steer   | ← → or A / D    | ◀ ▶     |
-| Brake   | ↓ or S          | BRAKE   |
-| Boost   | Space, ↑ or W   | BOOST   |
-| Pause   | P or Esc        | II      |
-| Restart | R               | ↻       |
-| Mute    | M               |         |
+| Action  | Keyboard        | Phone                                          |
+|---------|-----------------|------------------------------------------------|
+| Steer   | ← → or A / D    | Hold the left or right side, or use the joystick |
+| Brake   | ↓ or S          | BRAKE (bottom middle)                          |
+| Boost   | Space, ↑ or W   | BOOST (bottom middle)                          |
+| Pause   | P or Esc        | II (top right)                                 |
+| Restart | R               | ↻ (top right)                                  |
+| Mute    | M               |                                                |
+
+On phones you can switch between side steering and the joystick from the main menu or the pause screen.
 
 ## Tips
 
