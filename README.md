@@ -10,7 +10,7 @@ Works on desktop and mobile. No download, no account.
 
 ## Modes
 
-**Levels:** 26 short races across three seasons, each 20 to 70 seconds. Every level has three stars to earn:
+**Levels:** 50 short races across five seasons, each 20 to 70 seconds. Every season mixes different tracks, weather and challenges, and gets harder as you go. Every level has three stars to earn:
 1. Reach the finish line before time runs out
 2. Beat the par time
 3. Complete the level's challenge (no contact, close passes, never brake, hit a top speed, and more)
@@ -23,7 +23,7 @@ Finishing a level unlocks the next one. Once you set a best time, a ghost of tha
 
 **Endless:** race a never-ending circuit and reach each checkpoint before the clock runs out. Every checkpoint adds a little less time.
 
-**Garage:** design your own car. Pick the colours and pattern, or start from a preset.
+**Garage:** design your own car. Pick the colours and pattern, or start from a preset. If you pick a preset, that car is taken out of the traffic.
 
 ## Conditions
 
