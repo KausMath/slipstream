@@ -1,14 +1,35 @@
 # Slipstream
 
-Arcade time-attack racing in your browser.
+Arcade racing in your browser.
 
 ### ▶ Play it here: https://kausmath.github.io/slipstream
 
 Works on desktop and mobile. No download, no account.
 
-## How to play
+### 🏆 Creator's best (Endless): 128,216. Think you can beat it?
 
-Race down an endless circuit and reach each checkpoint before the clock runs out. Every checkpoint adds time, but a little less each time, so it keeps getting harder.
+## Modes
+
+**Levels:** 26 short races across three seasons, each 20 to 70 seconds. Every level has three stars to earn:
+1. Reach the finish line before time runs out
+2. Beat the par time
+3. Complete the level's challenge (no contact, close passes, never brake, hit a top speed, and more)
+
+Finishing a level unlocks the next one. Once you set a best time, a ghost of that run races alongside you.
+
+**Daily:** a brand new track every day, with its own weather, length and challenge.
+
+**Survival:** no clock. You have 3 lives, and every hit costs one. Traffic keeps building.
+
+**Endless:** race a never-ending circuit and reach each checkpoint before the clock runs out. Every checkpoint adds a little less time.
+
+**Garage:** design your own car. Pick the colours and pattern, or start from a preset.
+
+## Conditions
+
+Day, dusk, night, rain, fog, floodlit night races, and changeable weather where rain hits part of the lap. Each one changes how you drive: rain cuts grip, fog hides the road ahead, and at night you're racing by headlights and tail lights.
+
+## How to play
 
 - **Overtake** cars for points. Chain overtakes within a few seconds to build a combo, up to x8.
 - **Pass close** to a car for a bonus.
@@ -31,11 +52,14 @@ Race down an endless circuit and reach each checkpoint before the clock runs out
 
 - Pit when your tyres are around 50% and a pit lane is coming up. You can steer out of the pit lane as soon as you hit 100%, you don't have to drive the whole thing.
 - Spend boost on open road, not in traffic. A full bar can't charge any more, so don't sit on it.
+- Watch for "RAIN AHEAD" on changeable tracks and ease off before you hit the wet.
 - Not crashing matters more than anything else. One hit costs you 2 to 3 seconds and your combo.
 
 ## About
 
 Made by Kaustubh Mathur. Built with HTML5 Canvas and JavaScript, no libraries.
+
+Your progress, stars, best times and car design are saved in your own browser.
 
 This repository only hosts the playable build of the game.
 
