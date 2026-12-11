@@ -42,13 +42,16 @@ Day, dusk, night, rain, fog, floodlit night races, and changeable weather where 
 | Action  | Keyboard        | Phone                                          |
 |---------|-----------------|------------------------------------------------|
 | Steer   | ← → or A / D    | Hold the left or right side, or use the joystick |
-| Brake   | ↓ or S          | Slide your finger down, or BRAKE (bottom middle) |
-| Boost   | Space, ↑ or W   | Double tap and hold, or BOOST (bottom middle)  |
+| Brake   | ↓ or S          | Slide down in the middle strip, or BRAKE (bottom middle) |
+| Boost   | Space, ↑ or W   | Double tap and hold in the middle strip, or BOOST (bottom middle) |
 | Pause   | P or Esc        | II (top right)                                 |
+| Switch steering |         | TAP / JOY button (top right)                   |
 | Restart | R               | ↻ (top right)                                  |
 | Mute    | M               |                                                |
 
-On phones you can switch between side steering and the joystick from the main menu or the pause screen. The double tap and slide gestures work in side steering mode.
+On phones the screen is split into three zones: hold the left or right side to steer, and use the middle strip to double tap and hold for boost or slide down to brake. Switch to the joystick any time with the TAP / JOY button next to pause, or from the main menu or pause screen.
+
+New to the game? Tap the **?** on the main menu for a quick guide.
 
 ## Tips
 
