@@ -57,7 +57,7 @@ Day, dusk, night, rain, fog, floodlit night races, and changeable weather where 
 3. **Left-hand stick:** joystick under your left thumb, BOOST and BRAKE buttons on the right edge.
 4. **Right-hand stick:** joystick under your right thumb, BOOST and BRAKE buttons on the left edge.
 
-In the joystick styles you can choose whether the joystick appears wherever you touch or stays fixed in one spot, and make it Small, Medium or Large. Every style has a steering sensitivity setting from Very gentle to Very sharp, and a Try it box so you can feel the difference before you race. Pause is the button at the top right; from there you can resume, restart, change controls or go back to the menu.
+In the joystick styles you can choose whether the joystick appears wherever you touch or stays fixed in one spot, and make it Small, Medium or Large. Every style has a steering sensitivity setting from Very gentle to Very sharp, and a Try it box with a small looping practice road, so you can feel the difference before you race. Pause is the button at the top right; from there you can resume, restart, change controls or go back to the menu.
 
 New to the game? Tap the **?** on the main menu for a quick guide.
 
