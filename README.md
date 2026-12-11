@@ -31,7 +31,7 @@ Day, dusk, night, rain, fog, floodlit night races, and changeable weather where 
 
 ## How to play
 
-- **Overtake** cars for points. Chain overtakes within a few seconds to build a combo, up to x8.
+- **Overtake** cars for points. Chain overtakes within a few seconds to build a combo. Points multiply up to x8, and the chain keeps counting after that.
 - **Pass close** to a car for a bonus.
 - **Slipstream:** sit right behind a car to charge your boost.
 - **Tyres** wear out and slow you down. Drive through the blue pit lane on the right side of the track for fresh ones. It costs a few seconds.
