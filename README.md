@@ -39,17 +39,25 @@ Day, dusk, night, rain, fog, floodlit night races, and changeable weather where 
 
 ## Controls
 
-| Action  | Keyboard        | Phone                                          |
-|---------|-----------------|------------------------------------------------|
-| Steer   | ← → or A / D    | Hold the left or right side, or use the joystick |
-| Brake   | ↓ or S          | Slide down in the middle strip, or BRAKE (bottom middle) |
-| Boost   | Space, ↑ or W   | Double tap and hold in the middle strip, or BOOST (bottom middle) |
-| Pause   | P or Esc        | II (top right)                                 |
-| Switch steering |         | TAP / JOY button (top right)                   |
-| Restart | R               | ↻ (top right)                                  |
-| Mute    | M               |                                                |
+**Keyboard**
 
-On phones the screen is split into three zones: hold the left or right side to steer, and use the middle strip to double tap and hold for boost or slide down to brake. Switch to the joystick any time with the TAP / JOY button next to pause, or from the main menu or pause screen.
+| Action  | Keys            |
+|---------|-----------------|
+| Steer   | ← → or A / D    |
+| Brake   | ↓ or S          |
+| Boost   | Space, ↑ or W   |
+| Pause   | P or Esc        |
+| Restart | R               |
+| Mute    | M               |
+
+**Phone and tablet:** pick one of four control styles with the **Controls** button on the main menu or in the pause screen.
+
+1. **Tap & slide:** hold the left or right side of the screen to steer. Slide your thumb up to boost or down to brake, then move that same thumb left and right to steer until you lift it.
+2. **Joystick:** one thumb does everything. Drag left or right to steer, push up to boost, pull down to brake.
+3. **Left-hand stick:** joystick under your left thumb, BOOST and BRAKE buttons on the right edge.
+4. **Right-hand stick:** joystick under your right thumb, BOOST and BRAKE buttons on the left edge.
+
+In the joystick styles you can choose whether the joystick appears wherever you touch or stays fixed in one spot. Pause is the button at the top right; from there you can resume, restart, change controls or go back to the menu.
 
 New to the game? Tap the **?** on the main menu for a quick guide.
 
